@@ -1,0 +1,3 @@
+The game has an mod-loader which can (sadly) only load pure python mods. Mods should be put in the "mods"-folder. They can be ".py" files [simply imported by the game in the right moment], directories or zip-files. The last onces should contain an "mod.json" file [structure see documentation/modding]. Mods can subscribe to various load-events for every possible thing in the game [also for adding own events]. For an complete list see mod/ModLoader.py/class LoadingStages [every LoadingStage-instance represents an "theme". The first element is the name, the others are the events themselves]
+
+As mods are mostly not developted by myself, please report bugs firstly to their bug trackers
